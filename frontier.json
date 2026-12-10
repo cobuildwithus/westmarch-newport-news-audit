@@ -1,0 +1,12 @@
+{
+  "slug": "newport-news-audit",
+  "nodeId": "newport-news-audit",
+  "title": "Newport News spending audit",
+  "shortLabel": "Newport News audit",
+  "question": "Where does Newport News's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-newport-news-audit",
+  "benchmarkToolsSha": null
+}
